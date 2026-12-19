@@ -6,7 +6,7 @@
 }
 
 body {
-  margin: 0;
+  margin: 20;
   background: var(--page-bg);
   color: var(--text-color);
   font-family: Georgia, "Times New Roman", serif;
