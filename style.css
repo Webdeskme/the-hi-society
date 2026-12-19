@@ -1,1 +1,45 @@
+:root {
+  --page-bg: #f7f5ef;
+  --paper-bg: #ffffff;
+  --text-color: #222222;
+  --rule-color: #c9c5bb;
+}
 
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text-color);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+article,
+main {
+  background: var(--paper-bg);
+}
+
+h1,
+h2,
+h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--rule-color);
+}
